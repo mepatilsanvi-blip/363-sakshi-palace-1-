@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>363 Sakshi Palace | Wedding Venue</title>
+<meta name="description" content="363 Sakshi Palace is a wedding and event venue. See our spaces, facilities and send an enquiry.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#0f4c4a; --teal-dark:#0a3533; --gold:#e8a317; --ink:#1d2423;
+  --paper:#fbf9f6; --mist:#eef3f1; --line:#d9e2df;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Mulish',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.65;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;font-weight:700}
+h2{font-size:clamp(2rem,5vw,2.8rem);color:var(--teal);margin-bottom:12px}
+section{padding:72px 0}
+.lead{max-width:60ch;color:#47524f;margin-bottom:32px}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:var(--teal-dark);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:16px}
+.brand{font-family:var(--serif);font-size:1.5rem;font-weight:700;text-decoration:none}
+nav ul{display:flex;gap:22px;list-style:none}
+nav a{text-decoration:none;font-weight:600;font-size:.95rem;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--gold)}
+.menu-btn{display:none;background:none;border:1px solid #ffffff66;color:#fff;padding:8px 14px;border-radius:6px;font:inherit;cursor:pointer}
+
+/* hero */
+.hero{background:linear-gradient(rgba(10,53,51,.78),rgba(10,53,51,.78)),url('images/hero.jpg') center/cover,var(--teal);color:#fff;padding:120px 0 110px}
+.hero h1{font-size:clamp(2.6rem,8vw,5rem);max-width:14ch;margin-bottom:18px}
+.hero p{max-width:48ch;font-size:1.15rem;margin-bottom:30px;color:#e6efed}
+.btn{display:inline-block;background:var(--gold);color:#1d1500;font-weight:700;padding:14px 28px;border-radius:6px;text-decoration:none;border:0;font:inherit;font-weight:700;cursor:pointer;transition:background .2s}
+.btn:hover{background:#f2b83a}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff;margin-left:10px}
+.btn.ghost:hover{background:#ffffff22}
+
+/* about */
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.facts{background:var(--mist);border-left:4px solid var(--gold);padding:24px;border-radius:0 8px 8px 0}
+.facts li{list-style:none;padding:8px 0;border-bottom:1px solid var(--line)}
+.facts li:last-child{border:0}
+.facts strong{display:block;color:var(--teal)}
+
+/* spaces */
+.spaces{background:var(--mist)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.card .ph{height:170px;background:linear-gradient(135deg,var(--teal),#2b7a73);background-size:cover;background-position:center}
+.card .body{padding:20px}
+.card h3{font-size:1.5rem;color:var(--teal);margin-bottom:6px}
+.cap{font-weight:700;color:#8a5d00;margin-bottom:8px}
+
+/* facilities */
+.chips{display:flex;flex-wrap:wrap;gap:12px;list-style:none}
+.chips li{background:#fff;border:1px solid var(--teal);color:var(--teal);padding:10px 18px;border-radius:999px;font-weight:600}
+
+/* gallery */
+.gallery{background:var(--mist)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.shots figure{aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:linear-gradient(135deg,#2b7a73,var(--teal))}
+.shots img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.shots img:hover{transform:scale(1.05)}
+
+/* testimonials */
+blockquote{background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px;font-family:var(--serif);font-size:1.3rem;line-height:1.4}
+blockquote cite{display:block;margin-top:12px;font-family:var(--sans);font-size:.95rem;font-style:normal;color:#47524f}
+
+/* contact */
+.contact{background:var(--teal-dark);color:#fff}
+.contact h2{color:#fff}
+.contact .lead{color:#cfe0dd}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+form{display:grid;gap:14px}
+label{font-weight:600;font-size:.95rem}
+input,select,textarea{width:100%;padding:12px;border-radius:6px;border:1px solid #ffffff55;background:#ffffff14;color:#fff;font:inherit;margin-top:4px}
+select option{color:#000}
+input::placeholder,textarea::placeholder{color:#b9cfcb}
+.info p{margin-bottom:14px}
+.info a{color:var(--gold)}
+iframe{width:100%;height:240px;border:0;border-radius:8px;margin-top:10px;background:#ffffff22}
+#msg{min-height:1.4em;color:var(--gold);font-weight:600}
+
+footer{background:#06201f;color:#9db5b1;text-align:center;padding:22px 20px;font-size:.9rem}
+
+.wa{position:fixed;right:16px;bottom:16px;background:#25d366;color:#04361a;font-weight:700;padding:12px 18px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px #0004;z-index:20}
+
+@media(max-width:760px){
+  .menu-btn{display:block}
+  nav{position:absolute;top:64px;left:0;right:0;background:var(--teal-dark);display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:8px 20px 16px}
+  nav a{display:block;padding:12px 0}
+  .about,.cols{grid-template-columns:1fr}
+  .hero{padding:80px 0 70px}
+  .btn.ghost{margin:12px 0 0}
+  section{padding:52px 0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a href="#home" class="brand">363 Sakshi Palace</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#spaces">Spaces</a></li>
+        <li><a href="#facilities">Facilities</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+  <div class="hero">
+    <div class="wrap">
+      <h1>Your wedding, in a place made for it</h1>
+      <p>363 Sakshi Palace hosts weddings, receptions and family celebrations. Visit us, see the halls, and plan your date with our team.</p>
+      <a class="btn" href="#contact">Send an enquiry</a>
+      <a class="btn ghost" href="#spaces">See our spaces</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <h2>About 363 Sakshi Palace</h2>
+        <p class="lead">363 Sakshi Palace is an event venue in Chalisgaon, Maharashtra. Families and companies book it for weddings, receptions, parties, cultural functions, exhibitions and corporate events.</p>
+        <p>Along with the space, we can help with decoration, catering, event management and audio-visual arrangements, so you can plan your event with one team.</p>
+      </div>
+      <ul class="facts">
+        <!-- TODO: fill with real details -->
+        <li><strong>Address</strong>Dhule Bypass Rd, Derabardi Industrial Area, Chalisgaon, Bilakhed, Maharashtra 424119</li>
+        <li><strong>Events</strong>Weddings, receptions, parties, cultural functions, exhibitions, corporate events</li>
+        <li><strong>Capacity</strong>About 2,000 guests across our halls</li>
+        <li><strong>Hours</strong>Visits by appointment</li>
+        <li><strong>Phone</strong>+91 90350 57800</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="spaces" class="spaces">
+    <div class="wrap">
+      <h2>Our spaces</h2>
+      <p class="lead">Together our halls and lawns can host around 2,000 guests. Choose the space that fits your event.</p>
+      <div class="grid">
+        <article class="card">
+          <div class="ph" style="background-image:url('images/hall1.jpg')"></div>
+          <div class="body"><h3>Main Hall</h3><p>A large covered hall with a decorated stage and plenty of seating, open to the breeze on its sides.</p></div>
+        </article>
+        <article class="card">
+          <div class="ph" style="background-image:url('images/lawn.jpg')"></div>
+          <div class="body"><h3>Lawns</h3><p>Wide green lawns with a pavilion, ideal for ceremonies, receptions and evening gatherings.</p></div>
+        </article>
+        <article class="card">
+          <div class="ph" style="background-image:url('images/bungalow.jpg')"></div>
+          <div class="body"><h3>Bungalow</h3><p>A bungalow on the grounds for the families to rest and get ready.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="facilities">
+    <div class="wrap">
+      <h2>What's included</h2>
+      <p class="lead">Everything you need under one roof.</p>
+      <ul class="chips">
+        <li>Parking</li><li>Air conditioning</li><li>Stage and decor</li>
+        <li>Bungalow</li><li>Rooms for the families</li><li>Bridal room</li><li>Catering</li>
+        <li>Sound and lighting</li><li>Power backup</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <div class="wrap">
+      <h2>Gallery</h2>
+      <p class="lead">Photos of the venue and past events.</p>
+      <div class="shots">
+        
+        <figure><img src="images/g1.jpg" alt="Hall seating facing the stage, with a decorated mandap on the right" loading="lazy"></figure>
+        <figure><img src="images/g2.jpg" alt="Decorated stage inside the covered hall" loading="lazy"></figure>
+        <figure><img src="images/g3.jpg" alt="Lush green lawn seen through banana plant leaves" loading="lazy"></figure>
+        <figure><img src="images/g4.jpg" alt="Garden path lined with flowering shrubs" loading="lazy"></figure>
+        <figure><img src="images/g5.jpg" alt="The venue building with red and white walls, seen from the lawn" loading="lazy"></figure>
+        <figure><img src="images/g6.jpg" alt="Open lawn with a white pavilion and trees" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials">
+    <div class="wrap">
+      <h2>What guests say</h2>
+      <div class="grid">
+        <blockquote>"Such a beautifully manicured lush green lawns. Stunning n picture perfect location for your memorable events like Wedding , reception, family get-together and corporate events."<cite>Google review</cite></blockquote>
+        <blockquote>"Lovely place.. Plan an event here... You will definitely like and enjoy it."<cite>Google review</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Plan your date</h2>
+      <p class="lead">Tell us about your event. Your enquiry opens in WhatsApp so you can send it straight to our team.</p>
+      <div class="cols">
+        <form id="enquiry">
+          <div><label for="name">Your name</label><input id="name" required autocomplete="name"></div>
+          <div><label for="phone">Phone number</label><input id="phone" type="tel" required autocomplete="tel"></div>
+          <div><label for="type">Event type</label>
+            <select id="type"><option>Wedding</option><option>Reception</option><option>Engagement</option><option>Other</option></select></div>
+          <div><label for="date">Preferred date</label><input id="date" type="date"></div>
+          <div><label for="guests">Number of guests</label><input id="guests" type="number" min="1" placeholder="e.g. 300"></div>
+          <div><label for="note">Message</label><textarea id="note" rows="3" placeholder="Anything we should know"></textarea></div>
+          <button class="btn" type="submit">Send on WhatsApp</button>
+          <p id="msg" role="status"></p>
+        </form>
+        <div class="info">
+          
+          <p><strong>Address</strong><br>Dhule Bypass Rd, Derabardi Industrial Area, Chalisgaon, Bilakhed, Maharashtra 424119</p>
+          <p><strong>Phone</strong><br><a href="tel:+919035057800">+91 90350 57800</a></p>
+          <p><strong>Email</strong><br><a href="mailto:363sakshipalace@gmail.com">363sakshipalace@gmail.com</a></p>
+          <p><strong>Hours</strong><br>Visits by appointment</p>
+          
+          <iframe title="Map showing 363 Sakshi Palace" src="https://www.google.com/maps?q=Dhule+Bypass+Rd+Derabardi+Industrial+Area+Chalisgaon+Maharashtra+424119&output=embed" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>&copy; 2026 363 Sakshi Palace LLP. Website built by Sanvi Patil as a student project with the owner's permission.</footer>
+
+<a class="wa" id="waFloat" href="#contact">WhatsApp us</a>
+
+<script>
+  // Put the venue's WhatsApp number here in international format, digits only (e.g. 919876543210)
+  var WA_NUMBER = "919035057800";
+
+  var btn = document.getElementById("menuBtn"), nav = document.getElementById("nav");
+  btn.addEventListener("click", function () {
+    var open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open);
+  });
+  nav.addEventListener("click", function (e) {
+    if (e.target.tagName === "A") { nav.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); }
+  });
+
+  document.getElementById("waFloat").href = "https://wa.me/" + WA_NUMBER;
+
+  document.getElementById("enquiry").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var v = function (id) { return document.getElementById(id).value.trim(); };
+    var text = "Hello 363 Sakshi Palace, I'd like to enquire.\n" +
+      "Name: " + v("name") + "\nPhone: " + v("phone") + "\nEvent: " + v("type") +
+      "\nDate: " + (v("date") || "not decided") + "\nGuests: " + (v("guests") || "not sure") +
+      "\nMessage: " + (v("note") || "-");
+    window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text), "_blank");
+    document.getElementById("msg").textContent = "Thank you. Your enquiry is ready in WhatsApp.";
+  });
+</script>
+</body>
+</html>
